@@ -1,0 +1,45 @@
+erDiagram
+    GANGGUAN ||--o{ ATURAN : "dihasilkan oleh"
+    GANGGUAN ||--|{ SOLUSI : "memiliki"
+    ATURAN ||--|{ ATURAN_GEJALA : "terdiri atas"
+    GEJALA ||--o{ ATURAN_GEJALA : "menjadi syarat"
+
+    GANGGUAN {
+        varchar kode PK
+        varchar nama
+        varchar sumber
+    }
+    GEJALA {
+        varchar kode PK
+        varchar nama
+        varchar pertanyaan
+        varchar cara_cek
+        varchar sumber
+    }
+    ATURAN {
+        varchar kode PK
+        int urutan
+        varchar kode_gangguan FK
+        varchar sumber
+    }
+    ATURAN_GEJALA {
+        varchar kode_aturan PK, FK
+        varchar kode_gejala PK, FK
+    }
+    SOLUSI {
+        varchar kode_gangguan PK, FK
+        int urutan PK
+        varchar teks
+        varchar sumber
+    }
+
+    RIWAYAT {
+        int id PK
+        varchar waktu
+        varchar gejala
+        varchar status
+        varchar diagnosis_utama
+        varchar kemungkinan_lain
+        varchar aturan_terpenuhi
+        varchar basis_data
+    }

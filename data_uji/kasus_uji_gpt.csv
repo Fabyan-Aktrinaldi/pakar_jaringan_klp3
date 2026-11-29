@@ -1,0 +1,31 @@
+no,sumber_kasus,kunci_jawaban,skenario,gejala_diamati,catatan\
+1,Skenario pakar (AI),P01,"Internet rumah mati total pada semua perangkat dan lampu LOS modem menyala merah setelah kabel fiber optik di luar rumah tertarik kendaraan.","G01,G02",\
+2,Skenario pakar (AI),P01,"Koneksi internet di kantor kecil tiba-tiba terputus pada seluruh komputer dan HP meskipun modem serta router masih menyala normal, sementara lampu LOS modem berkedip merah.","G01,G02,G09",\
+3,Skenario pakar (AI),P01,"Setelah hujan deras, seluruh perangkat di rumah tidak dapat mengakses internet dan lampu LOS modem menyala merah akibat gangguan jalur fiber dari penyedia layanan.","G01,G02,G18",\
+4,Skenario pakar (AI),P02,"Modem di rumah mati sepenuhnya setelah adaptor dayanya rusak sehingga tidak ada lampu indikator yang menyala.","G01,G03",\
+5,Skenario pakar (AI),P02,"Modem kantor tiba-tiba tidak menyala setelah mengalami kerusakan perangkat keras dan seluruh pengguna kehilangan koneksi internet.","G01,G03,G09",\
+6,Skenario pakar (AI),P02,"Setelah listrik rumah kembali menyala, modem tetap tidak menunjukkan lampu power dan semua perangkat tidak bisa mengakses internet.","G01,G03",\
+7,Skenario pakar (AI),P03,"Router utama di rumah mengalami kerusakan komponen sehingga lampu power tidak menyala dan seluruh perangkat kehilangan koneksi jaringan.","G01,G05,G10",\
+8,Skenario pakar (AI),P03,"Router kantor mengalami kerusakan dan lampu power berkedip terus-menerus sehingga komputer tidak bisa melakukan ping ke router.","G01,G04,G05",\
+9,Skenario pakar (AI),P03,"Router rumah mati setelah mengalami kerusakan adaptor, sedangkan modem masih menyala normal dan nama WiFi tidak lagi muncul.","G01,G05,G10",\
+10,Skenario pakar (AI),P04,"Modem dan router rumah mengalami hang setelah beroperasi berhari-hari sehingga internet mati pada semua perangkat meskipun lampu indikator tetap menyala.","G01,G04,G09",\
+11,Skenario pakar (AI),P04,"Router kantor tidak merespons permintaan ping dari komputer dan koneksi internet terputus meskipun lampu power terlihat menyala normal.","G01,G04",\
+12,Skenario pakar (AI),P04,"Saat banyak perangkat digunakan bersamaan, modem dan router berhenti merespons sehingga pengguna tersambung ke WiFi tetapi tidak dapat membuka internet.","G01,G04,G09,G18",\
+13,Skenario pakar (AI),P05,"Komputer kantor tidak mendapatkan koneksi jaringan karena kabel LAN yang digunakan mengalami kerusakan pada bagian dalam.","G06,G08",\
+14,Skenario pakar (AI),P05,"Karyawan tidak bisa mengakses jaringan melalui komputer karena konektor kabel LAN longgar dan lampu port LAN pada router tidak menyala.","G06,G07,G08",\
+15,Skenario pakar (AI),P05,"Setelah meja komputer dipindahkan, kabel LAN tertekuk dan rusak sehingga komputer kehilangan koneksi internet meskipun WiFi pada HP tetap berfungsi.","G06,G08",\
+16,Skenario pakar (AI),P06,"Access point tambahan di lantai dua rumah mengalami kerusakan dan lampu power tidak menyala sehingga nama WiFi tambahan tidak muncul.","G10,G11",\
+17,Skenario pakar (AI),P06,"Access point di kantor kecil rusak total sehingga pengguna di ruangan tersebut tidak menemukan nama WiFi meskipun router utama masih berfungsi.","G10,G11",\
+18,Skenario pakar (AI),P06,"Access point rumah mati akibat kerusakan adaptor dan perangkat HP tidak menemukan jaringan WiFi dari pemancar tambahan tersebut.","G10,G11",\
+19,Skenario pakar (AI),P07,"Access point di ruang kerja berhenti merespons meskipun lampu power menyala sehingga pengguna tidak bisa mengakses jaringan melalui perangkat tersebut.","G12,G10",\
+20,Skenario pakar (AI),P07,"WiFi dari access point kantor masih terlihat pada HP tetapi perangkat tidak dapat tersambung karena access point mengalami hang.","G09,G12",\
+21,Skenario pakar (AI),P07,"Access point rumah mengalami hang setelah digunakan terus-menerus sehingga koneksi WiFi terputus dan perangkat tidak dapat mengakses internet.","G09,G12,G18",\
+22,Skenario pakar (AI),P08,"Laptop berhasil tersambung ke WiFi rumah tetapi gagal memperoleh alamat IP otomatis dari router sehingga tidak dapat membuka internet.","G09,G13",\
+23,Skenario pakar (AI),P08,"Komputer kantor menampilkan tanda seru kuning pada ikon jaringan karena gagal mendapatkan alamat IP dari server DHCP.","G13,G15",\
+24,Skenario pakar (AI),P08,"HP tidak bisa mengakses internet melalui WiFi karena gagal memperoleh alamat IP otomatis, tetapi koneksi kembali normal setelah pengguna memasukkan alamat IP secara manual.","G09,G13,G14",\
+25,Skenario pakar (AI),P09,"Dua komputer kantor menggunakan alamat IP statis yang sama sehingga salah satu komputer mengalami gangguan koneksi jaringan secara bergantian.","G16,G17",\
+26,Skenario pakar (AI),P09,"Laptop rumah mengalami konflik alamat IP dengan perangkat lain karena alamat IP statis yang digunakan ternyata sudah dipakai perangkat lain.","G09,G16,G17",\
+27,Skenario pakar (AI),P09,"Setelah konfigurasi jaringan diubah, dua perangkat kantor memakai alamat IP yang sama dan komputer menampilkan tanda seru kuning pada ikon jaringan.","G15,G16,G17",\
+28,Skenario pakar (AI),P10,"Internet di rumah terasa lambat pada malam hari ketika seluruh anggota keluarga melakukan streaming video dan bermain game secara bersamaan.","G18,G19",\
+29,Skenario pakar (AI),P10,"Karyawan kantor mengeluhkan halaman web yang lama terbuka karena terlalu banyak komputer dan HP menggunakan koneksi internet pada waktu yang sama.","G18,G19",\
+30,Skenario pakar (AI),P10,"Koneksi internet rumah melambat saat beberapa perangkat mengunduh file berukuran besar, meskipun semua perangkat masih dapat mengakses internet.","G18,G19",\

@@ -1,0 +1,12 @@
+﻿no,skenario,hasil_aktual,status
+1,Membuka halaman utama,"Judul, petunjuk penggunaan, 19 pertanyaan gejala, tombol: ['Diagnosis', 'Ulangi konsultasi']",Sesuai
+2,Diagnosis satu aturan terpenuhi,**Diagnosis utama: Access point mati atau rusak** (P06) | Solusi awal tampil (1 dari 1 butir),Sesuai
+3,Aturan bagian dari aturan lebih spesifik,**Diagnosis utama: Router mati atau rusak** (P03) | Solusi awal tampil (1 dari 1 butir),Sesuai
+4,Dua aturan terpenuhi,**Diagnosis utama: Gangguan jalur penyedia layanan (kabel fiber)** (P01) | Kemungkinan lain: Modem atau router hang (P04) | Solusi awal tampil (1 dari 1 butir),Sesuai
+5,Satu gejala saja,Gangguan belum teridentifikasi. Gejala yang dipilih belum memenuhi aturan mana pun. Coba periksa kembali gejala lain pada jaringan Anda.,Sesuai
+6,Tidak ada gejala dipilih,Gangguan belum teridentifikasi. Belum ada gejala yang dipilih.,Sesuai
+7,Gangguan alamat IP,**Diagnosis utama: Gagal memperoleh alamat IP otomatis (DHCP)** (P08) | Solusi awal tampil (1 dari 1 butir),Sesuai
+8,Mengulang diagnosis,Hasil pertama: **Diagnosis utama: Access point mati atau rusak** (P06); setelah ubah jawaban hasil lama dihapus: True; hasil baru: **Diagnosis utama: Gagal memperoleh alamat IP otomatis (DHCP)** (P08) | Solusi awal tampil (1 dari 1 butir),Sesuai
+9,Membuka halaman Istilah Jaringan,"Halaman terbuka tanpa galat; 3 tab: ['Perangkat jaringan', 'Istilah umum', 'Alur jaringan']",Sesuai
+10,Masuk halaman Admin,"Kata sandi salah: pesan galat tampil, halaman tertutup; kata sandi benar: halaman admin tampil (6 tab)",Sesuai
+11,Pencatatan riwayat,"Riwayat bertambah 1; baris terbaru: gejala G06,G07,G08, diagnosis P05, status teridentifikasi; Admin menampilkan total konsultasi 9",Sesuai

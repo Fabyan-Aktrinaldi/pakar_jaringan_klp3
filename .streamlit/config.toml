@@ -1,0 +1,14 @@
+# Tema terang modern. Hapus berkas ini bila ingin mengikuti tema bawaan/ sistem.
+[theme]
+base = "light"
+primaryColor = "#0F8A9D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF5F7"
+textColor = "#16323A"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

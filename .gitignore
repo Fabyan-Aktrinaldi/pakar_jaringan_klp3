@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Rahasia dan data lokal (JANGAN di-commit)
+.env
+.streamlit/secrets.toml
+pakar.db
+riwayat_konsultasi.csv
+kasus_uji_terisi.csv
